@@ -9,7 +9,9 @@
   <a href="https://twitter.com/intent/follow?screen_name=nikolay_a00&region=follow_link"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"></a>
 </p>
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=nadvolod&theme=2)](https://git-wrapped.com/profiles/nadvolod?theme=2)
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/nadvolod?theme=2"><img src="./wrapped-2026.png" alt="My 2026 GitHub Wrapped" width="720"></a>
+</p>
 
 
 ---
