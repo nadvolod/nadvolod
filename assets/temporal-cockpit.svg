@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 318" width="1280" height="636" role="img" aria-label="Temporal Cockpit: the Temporal UI, an order storefront, the running code, and a control dock on one screen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#131a2b"/></linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9FF"/><stop offset="1" stop-color="#8B7CFF"/></linearGradient>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .a{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+    .e{opacity:0}
+    .e1{animation-name:e1}.e2{animation-name:e2}.e3{animation-name:e3}.e4{animation-name:e4}.e5{animation-name:e5}
+    @keyframes e1{0%,8%{opacity:0}12%,94%{opacity:1}100%{opacity:0}}
+    @keyframes e2{0%,23%{opacity:0}27%,94%{opacity:1}100%{opacity:0}}
+    @keyframes e3{0%,38%{opacity:0}42%,94%{opacity:1}100%{opacity:0}}
+    @keyframes e4{0%,53%{opacity:0}57%,94%{opacity:1}100%{opacity:0}}
+    @keyframes e5{0%,68%{opacity:0}72%,94%{opacity:1}100%{opacity:0}}
+    .cur{animation-name:cur}
+    @keyframes cur{0%,22%{transform:translateY(0)}27%,37%{transform:translateY(16px)}42%,52%{transform:translateY(32px)}57%,100%{transform:translateY(48px)}}
+    .bar{transform-box:fill-box;transform-origin:left center;animation-name:bar}
+    @keyframes bar{0%,8%{transform:scaleX(0)}27%{transform:scaleX(.35)}42%{transform:scaleX(.6)}57%{transform:scaleX(.85)}72%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+  </style>
+  <rect width="640" height="318" fill="url(#bg)"/>
+  <text x="24" y="30" class="mono" font-size="11" letter-spacing="2.5" fill="#00D9FF">TEMPORAL COCKPIT</text>
+  <text x="616" y="30" class="sans" font-size="11" fill="#9198a1" text-anchor="end">Watch a Workflow run, live</text>
+  <g fill="#0d1117" stroke="#30363d">
+    <rect x="24" y="44" width="290" height="216" rx="8"/>
+    <rect x="326" y="44" width="290" height="100" rx="8"/>
+    <rect x="326" y="154" width="290" height="106" rx="8"/>
+  </g>
+  <g class="sans" font-size="10" font-weight="600" fill="#9198a1">
+    <text x="36" y="63">Temporal UI</text><text x="338" y="63">Storefront</text><text x="338" y="173">Running code</text>
+  </g>
+  <g class="mono" font-size="10" fill="#c9d1d9">
+    <g class="a e e1"><rect x="36" y="74" width="266" height="26" rx="5" fill="#161b22"/><circle cx="50" cy="87" r="4" fill="#00D9FF"/><text x="62" y="90.5">WorkflowExecutionStarted</text></g>
+    <g class="a e e2"><rect x="36" y="106" width="266" height="26" rx="5" fill="#161b22"/><circle cx="50" cy="119" r="4" fill="#8B7CFF"/><text x="62" y="122.5">ActivityTaskScheduled</text></g>
+    <g class="a e e3"><rect x="36" y="138" width="266" height="26" rx="5" fill="#161b22"/><circle cx="50" cy="151" r="4" fill="#8B7CFF"/><text x="62" y="154.5">ActivityTaskStarted</text></g>
+    <g class="a e e4"><rect x="36" y="170" width="266" height="26" rx="5" fill="#161b22"/><circle cx="50" cy="183" r="4" fill="#8B7CFF"/><text x="62" y="186.5">ActivityTaskCompleted</text></g>
+    <g class="a e e5"><rect x="36" y="202" width="266" height="26" rx="5" fill="#161b22"/><circle cx="50" cy="215" r="4" fill="#3DDC84"/><text x="62" y="218.5">WorkflowExecutionCompleted</text></g>
+  </g>
+  <rect x="338" y="74" width="266" height="56" rx="6" fill="#161b22"/>
+  <text x="350" y="96" class="sans" font-size="11" font-weight="600" fill="#f0f6fc">New order</text>
+  <rect x="350" y="108" width="242" height="6" rx="3" fill="#30363d"/>
+  <rect x="350" y="108" width="242" height="6" rx="3" fill="url(#hl)" class="a bar"/>
+  <rect x="338" y="182" width="266" height="14" rx="3" fill="#00D9FF" opacity=".16" class="a cur"/>
+  <g fill="#3d444d">
+    <rect x="346" y="186" width="150" height="6" rx="3"/><rect x="346" y="202" width="190" height="6" rx="3"/>
+    <rect x="346" y="218" width="130" height="6" rx="3"/><rect x="346" y="234" width="170" height="6" rx="3"/>
+  </g>
+  <g class="sans" font-size="10" font-weight="600" text-anchor="middle">
+    <rect x="236" y="272" width="64" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="268" y="289" fill="#c9d1d9">Step</text>
+    <rect x="308" y="272" width="96" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="356" y="289" fill="#c9d1d9">Slow motion</text>
+  </g>
+</svg>
