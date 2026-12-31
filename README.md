@@ -1,7 +1,7 @@
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Nikolay Advolodkin: I build agents that survive in production. Founder of UltimateQA." /></p>
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="Nikolay Advolodkin: I build agents that survive in production. Staff Developer Advocate at Temporal. Founder of UltimateQA." /></p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00D9FF&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B+I'm+Nikolay+Advolodkin;AI+Agents+%7C+Distributed+Systems+%7C+Temporal;Founder+of+UltimateQA;Trained+150%2C000%2B+Engineers+in+190+Countries" alt="Hi, I'm Nikolay Advolodkin. AI Agents, Distributed Systems, Temporal. Founder of UltimateQA. Trained 150,000+ engineers in 190 countries." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00D9FF&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B+I'm+Nikolay+Advolodkin;AI+Agents+%7C+Distributed+Systems+%7C+Temporal;Staff+Developer+Advocate+at+Temporal;Founder+of+UltimateQA;Trained+150%2C000%2B+Engineers+in+190+Countries" alt="Hi, I'm Nikolay Advolodkin. AI Agents, Distributed Systems, Temporal. Staff Developer Advocate at Temporal. Founder of UltimateQA. Trained 150,000+ engineers in 190 countries." />
 </div>
 
 ---
@@ -64,7 +64,7 @@
     </td>
     <td align="center" width="33%" valign="top">
       <h3>📊 Magic Social</h3>
-      <p>AI agent that turns GitHub commits into LinkedIn posts</p>
+      <p>AI agent that turns ideas into LinkedIn drafts</p>
       <a href="https://github.com/nadvolod/magic-social"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Magic Social code" /></a>
     </td>
     <td align="center" width="33%" valign="top">
@@ -112,7 +112,7 @@
       <a href="https://www.udemy.com/course/temporal-for-beginners/"><img src="https://img.shields.io/badge/Enroll_Now-A435F0?style=for-the-badge&logo=Udemy&logoColor=white" alt="Enroll in Temporal for Beginners" /></a>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://img.shields.io/badge/⭐_4.6_Rating-9000%2B_Reviews-FFD700?style=for-the-badge" alt="4.6 rating, 9000+ reviews" />
+      <img src="https://img.shields.io/badge/⭐_4.3_Rating-9%2C300%2B_Reviews-FFD700?style=for-the-badge" alt="4.3 rating, 9,300+ reviews" />
       <h3>Selenium WebDriver Masterclass with C#</h3>
       <p>Build enterprise-level automation frameworks from scratch</p>
       <p>📊 <b>29,000+ students</b> | ⏱️ <b>44+ hours</b></p>
